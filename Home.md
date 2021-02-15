@@ -1,7 +1,7 @@
 Welcome to the Light-and-Schools wiki!
 
 # Light-and-Schools
-personal GitHub repo for the Uni Hamburg Light and Schools projet
+Light and Schools is a project by the University of Hamburg, Germany to bring programming and coding a bit more near to children of Hamburg's schools. In this Repository you can find my "solutions" to the projects as well as a beginners guide for people who never even touched anything in programming before.
 
 ## Projects
 * Turtle
