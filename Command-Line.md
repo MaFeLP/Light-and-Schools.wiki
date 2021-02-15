@@ -12,6 +12,7 @@ Here you can find detailed
 2. Then press and release the [space bar](https://en.wikipedia.org/wiki/Space_bar).
 3. Release both keys. A black box titled `Spotlight Search` should appear in the middle of your screen.
 4. Type `Terminal` and hit enter.
+5. Done! You can now enter the specified commands.
 
 ## Linux
 1. If you use Linux, you should know, how to open your terminal :)
