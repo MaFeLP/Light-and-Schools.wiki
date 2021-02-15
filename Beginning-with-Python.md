@@ -17,5 +17,14 @@ For the online mode, you just need to start at [section "getting the files"](htt
 For the offline mode, follow the [Installation Guide](https://github.com/MaFeLP/Light-and-Schools/wiki/Installation-Guide).
 
 After finishing the **complete** [Installation Guide](https://github.com/MaFeLP/Light-and-Schools/wiki/Installation-Guide), continue your journey with: starting the `jupyterlab`:
-1. Open a command line.
+1. Open a [command line](command-line).
 2. Type `jupyter-lab` and press enter.
+3. If your browser doesn't open directly, go to [http://localhost:8888/lab](http://localhost:8888/lab)
+
+***
+
+## Getting started with the tutorial
+1. [Get all necessary files](https://github.com/MaFeLP/Light-and-Schools/wiki/Installation-Guide#getting-the-files)
+2. Depending on: if you want to do more difficult or more easy tasks, upload the corresponding file (schwer=difficult, leicht=easy) to your Jupyter Lab of choice, ether in online or offline mode.
+3. Start with the tasks in the corresponding `*.ipynb` notebook and work it through.
+4. **If you use online mode, make sure to save your files on your local hard drive!**
