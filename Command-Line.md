@@ -1,5 +1,5 @@
 # Command Line Interface
-Here you can find detailed 
+Here you can find detailed Information about how you can access a command line on your operating system.
 ## Windows
 1. Press and hold the [windows key](https://en.wikipedia.org/wiki/Windows_key).
 2. Then press and release the letter `R`.
