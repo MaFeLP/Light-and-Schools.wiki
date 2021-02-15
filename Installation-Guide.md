@@ -46,4 +46,4 @@ Go to the [releases page](https://github.com/MaFeLP/Light-and-Schools/releases) 
   2. Click on the green button labeled `code` on the top right corner of the file-browser.
   3. Choose one fitting option:
 * On Linux:
-Paste this command (`https://github.com/MaFeLP/Light-and-Schools.git`) into your terminal and hit enter.
+Paste this command (`git clone https://github.com/MaFeLP/Light-and-Schools.git`) into your terminal and hit enter.
