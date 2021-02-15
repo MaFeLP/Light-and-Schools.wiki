@@ -19,7 +19,7 @@ For Arch Linux:
 ## Dependencies
 You need the following dependencies to run certain parts of this program:
 ### How to install missing dependencies:
-1. Open your [./Command-Line](command-line)
+1. Open your [Command-Line](command-line)
 2. Type: `pip install <dependency-name>`
 
 If you have python and python3 installed, you need to install the dependencies with `pip3 install <dependency-name>`
